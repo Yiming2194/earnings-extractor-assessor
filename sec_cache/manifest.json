@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T17:53:53+08:00",
+  "fetched_at": "2026-12-01T18:09:16+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,103 +16,103 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 628 ms"
+      "detail": "HTTP 200, 59 KB in 58 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 446 ms"
+      "detail": "HTTP 200, 60 KB in 48 ms"
     },
     {
       "name": "Earnings radar, page 3",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=200",
       "ok": true,
-      "detail": "HTTP 200, 6 KB in 360 ms"
+      "detail": "HTTP 200, 6 KB in 43 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 137 ms"
+      "detail": "HTTP 200, 149 KB in 131 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 116 ms"
+      "detail": "HTTP 200, 1 KB in 36 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 155 ms"
+      "detail": "HTTP 200, 361 KB in 42 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 127 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 105 ms"
+      "detail": "HTTP 200, 1 KB in 31 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 108 ms"
+      "detail": "HTTP 200, 657 KB in 38 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 74 ms"
+      "detail": "HTTP 200, 153 KB in 25 ms"
     },
     {
       "name": "Permianville Royalty Trust filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1520048/000110465926129695/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 107 ms"
+      "detail": "HTTP 200, 1 KB in 33 ms"
     },
     {
       "name": "Permianville Royalty Trust press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1520048/000110465926129695/tm2630177d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 20 KB in 144 ms"
+      "detail": "HTTP 200, 20 KB in 49 ms"
     },
     {
       "name": "GameSquare Holdings, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052996/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 117 ms"
+      "detail": "HTTP 200, 1 KB in 34 ms"
     },
     {
       "name": "GameSquare Holdings, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052996/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 141 KB in 262 ms"
+      "detail": "HTTP 200, 141 KB in 45 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 130 ms"
+      "detail": "HTTP 200, 3,175 KB in 32 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 146 ms"
+      "detail": "HTTP 200, 4,447 KB in 36 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 129 ms"
+      "detail": "HTTP 200, 2,745 KB in 39 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -124,7 +124,7 @@
       "name": "GameSquare Holdings, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001714562.json",
       "ok": true,
-      "detail": "HTTP 200, 1,085 KB in 187 ms"
+      "detail": "HTTP 200, 1,085 KB in 280 ms"
     }
   ],
   "files": [
