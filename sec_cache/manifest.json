@@ -1,165 +1,151 @@
 {
-  "fetched_at": "2026-12-04T05:09:05+08:00",
+  "fetched_at": "2026-12-04T18:37:32+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-19",
-    "end": "2026-12-03",
+    "start": "2026-11-20",
+    "end": "2026-12-04",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 21,
-  "answered": 21,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 327 ms"
+      "detail": "HTTP 200, 59 KB in 241 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 496 ms"
-    },
-    {
-      "name": "Earnings radar, page 3",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03&from=200",
-      "ok": true,
-      "detail": "HTTP 200, 5 KB in 300 ms"
+      "detail": "HTTP 200, 46 KB in 57 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 36 ms"
+      "detail": "HTTP 200, 148 KB in 85 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 125 ms"
+      "detail": "HTTP 200, 1 KB in 90 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 36 ms"
+      "detail": "HTTP 200, 361 KB in 78 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 26 ms"
+      "detail": "HTTP 200, 156 KB in 15 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 35 ms"
+      "detail": "HTTP 200, 1 KB in 56 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 47 ms"
+      "detail": "HTTP 200, 657 KB in 87 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 23 ms"
+      "detail": "HTTP 200, 153 KB in 12 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/index.json",
+      "name": "GoodRx Holdings, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000231/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 52 ms"
+      "detail": "HTTP 200, 1 KB in 51 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/0000048465-26-000069-index.htm",
+      "name": "GoodRx Holdings, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000231/0001809519-26-000231-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 24 ms"
+      "detail": "HTTP 200, 10 KB in 59 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
+      "name": "GoodRx Holdings, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000231/gdrxq326-exx991pressrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 754 KB in 80 ms"
+      "detail": "HTTP 200, 1,314 KB in 90 ms"
     },
     {
-      "name": "American Outdoor Brands, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/index.json",
+      "name": "VEEVA SYSTEMS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 47 ms"
+      "detail": "HTTP 200, 1 KB in 59 ms"
     },
     {
-      "name": "American Outdoor Brands, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
+      "name": "VEEVA SYSTEMS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 75 ms"
-    },
-    {
-      "name": "American Outdoor Brands, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm",
-      "ok": true,
-      "detail": "HTTP 200, 262 KB in 37 ms"
+      "detail": "HTTP 200, 389 KB in 114 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 49 ms"
+      "detail": "HTTP 200, 3,175 KB in 48 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 25 ms"
+      "detail": "HTTP 200, 4,447 KB in 54 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 240 ms"
+      "detail": "HTTP 200, 2,745 KB in 44 ms"
     },
     {
-      "name": "HORMEL FOODS CORP /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json",
+      "name": "GoodRx Holdings, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001809519.json",
       "ok": true,
-      "detail": "HTTP 200, 3,443 KB in 113 ms"
+      "detail": "HTTP 200, 1,190 KB in 41 ms"
     },
     {
-      "name": "American Outdoor Brands, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808997.json",
+      "name": "VEEVA SYSTEMS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393052.json",
       "ok": true,
-      "detail": "HTTP 200, 1,154 KB in 87 ms"
+      "detail": "HTTP 200, 2,793 KB in 216 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000048465.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001393052.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001808997.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001809519.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "efts.sec.gov_search-index_from200.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1393052_000139305226000046_index.json",
+    "www.sec.gov_Archives_edgar_data_1393052_000139305226000046_veev-20261031xex991.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_0001808997-26-000060-index.htm",
-    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_aout-20261202xexx991.htm",
-    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_index.json",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_0000048465-26-000069-index.htm",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_hrlearningsrelease2026q4.htm",
-    "www.sec.gov_Archives_edgar_data_48465_000004846526000069_index.json"
+    "www.sec.gov_Archives_edgar_data_1809519_000180951926000231_0001809519-26-000231-index.htm",
+    "www.sec.gov_Archives_edgar_data_1809519_000180951926000231_gdrxq326-exx991pressrelease.htm",
+    "www.sec.gov_Archives_edgar_data_1809519_000180951926000231_index.json"
   ]
 }
