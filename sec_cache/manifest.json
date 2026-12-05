@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:47:52+08:00",
+  "fetched_at": "2026-12-05T10:52:14+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,123 +16,123 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 170 ms"
+      "detail": "HTTP 200, 59 KB in 138 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-20&enddt=2026-12-04&from=100",
       "ok": true,
-      "detail": "HTTP 200, 46 KB in 142 ms"
+      "detail": "HTTP 200, 48 KB in 64 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 99 ms"
+      "detail": "HTTP 200, 148 KB in 97 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 117 ms"
+      "detail": "HTTP 200, 1 KB in 173 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 100 ms"
+      "detail": "HTTP 200, 361 KB in 208 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 39 ms"
+      "detail": "HTTP 200, 156 KB in 93 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 44 ms"
+      "detail": "HTTP 200, 1 KB in 106 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 105 ms"
+      "detail": "HTTP 200, 657 KB in 141 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 36 ms"
+      "detail": "HTTP 200, 153 KB in 56 ms"
     },
     {
-      "name": "GoodRx Holdings, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000231/index.json",
+      "name": "SEMTECH CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 173 ms"
+      "detail": "HTTP 200, 1 KB in 84 ms"
     },
     {
-      "name": "GoodRx Holdings, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000231/0001809519-26-000231-index.htm",
+      "name": "SEMTECH CORP filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/0000088941-26-000045-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 768 ms"
+      "detail": "HTTP 200, 10 KB in 78 ms"
     },
     {
-      "name": "GoodRx Holdings, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000231/gdrxq326-exx991pressrelease.htm",
+      "name": "SEMTECH CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/smtc-10252026x8k991.htm",
       "ok": true,
-      "detail": "HTTP 200, 1,314 KB in 823 ms"
+      "detail": "HTTP 200, 505 KB in 95 ms"
     },
     {
-      "name": "VEEVA SYSTEMS INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/index.json",
+      "name": "Niki BioSolutions, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734005/000121390026122933/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 64 ms"
+      "detail": "HTTP 200, 1 KB in 97 ms"
     },
     {
-      "name": "VEEVA SYSTEMS INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm",
+      "name": "Niki BioSolutions, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734005/000121390026122933/ea031301501ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 389 KB in 88 ms"
+      "detail": "HTTP 200, 33 KB in 87 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 159 ms"
+      "detail": "HTTP 200, 3,175 KB in 93 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 118 ms"
+      "detail": "HTTP 200, 4,447 KB in 128 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 172 ms"
+      "detail": "HTTP 200, 2,745 KB in 105 ms"
     },
     {
-      "name": "GoodRx Holdings, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001809519.json",
+      "name": "SEMTECH CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000088941.json",
       "ok": true,
-      "detail": "HTTP 200, 1,190 KB in 229 ms"
+      "detail": "HTTP 200, 3,860 KB in 107 ms"
     },
     {
-      "name": "VEEVA SYSTEMS INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393052.json",
+      "name": "Niki BioSolutions, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001734005.json",
       "ok": true,
-      "detail": "HTTP 200, 2,793 KB in 1209 ms"
+      "detail": "HTTP 200, 1,019 KB in 190 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000088941.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001393052.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001809519.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001734005.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -140,12 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1393052_000139305226000046_index.json",
-    "www.sec.gov_Archives_edgar_data_1393052_000139305226000046_veev-20261031xex991.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1809519_000180951926000231_0001809519-26-000231-index.htm",
-    "www.sec.gov_Archives_edgar_data_1809519_000180951926000231_gdrxq326-exx991pressrelease.htm",
-    "www.sec.gov_Archives_edgar_data_1809519_000180951926000231_index.json"
+    "www.sec.gov_Archives_edgar_data_1734005_000121390026122933_ea031301501ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1734005_000121390026122933_index.json",
+    "www.sec.gov_Archives_edgar_data_88941_000008894126000045_0000088941-26-000045-index.htm",
+    "www.sec.gov_Archives_edgar_data_88941_000008894126000045_index.json",
+    "www.sec.gov_Archives_edgar_data_88941_000008894126000045_smtc-10252026x8k991.htm"
   ]
 }
